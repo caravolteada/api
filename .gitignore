@@ -1,0 +1,25 @@
+# Dependencias
+/vendor/
+composer.lock
+
+# Archivos de entorno
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Configuración del IDE
+.idea/
+.vscode/
+*.swp
+*.swo
